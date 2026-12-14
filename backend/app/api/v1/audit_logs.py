@@ -44,5 +44,5 @@ def get_audit_logs(
         }
         for item in entries
     ]
-   def incremental_test():
-    return "Incremental parsing works" 
+  def incremental_test():
+    return "Incremental parsing test v2" 
